@@ -39,6 +39,8 @@ The scripts read answers only from this file. If a value is missing (null, empty
 | messaging | fallbackDays | Days to wait for a referral reply before applying directly (default 4) |
 | answers | referredBy, howDidYouHear, hasOtherOffers, communicationRating, englishLevel, leadershipSummary, scaleSummary, cloudSummary, toolsSummary | Optional text for questions that need a judgement. Null means ask |
 | declarations | conflictOfInterest, restrictionsOrRelatives, criminalOrDisciplinary | true/false. Null means ask |
+| interviewPrep | preferredPrepHoursPerDay | Optional. Hours per day you can study. Sets the pace of the prep plan |
+| interviewPrep | stories | Optional list of real examples (title, themes, situation, task, action, result). Used for STAR stories. Leave empty to be asked |
 | selfIdentification | gender, raceEthnicity, veteranStatus, disabilityStatus, other | Default "Prefer not to say" (matched to the form's decline option) |
 
 Keys that start with `_` are comments and are ignored.

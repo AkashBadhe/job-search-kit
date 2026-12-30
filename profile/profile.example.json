@@ -105,6 +105,21 @@
     "criminalOrDisciplinary": null
   },
 
+  "interviewPrep": {
+    "_doc": "Optional. Used by the interview prep module (#interview-prep). Stories are real examples from your work, never invented.",
+    "preferredPrepHoursPerDay": 2,
+    "stories": [
+      {
+        "title": "Example: reduced report turnaround time",
+        "themes": ["achievement", "process improvement"],
+        "situation": "Example Corp's monthly report took five days to produce.",
+        "task": "Jane owned the reporting process.",
+        "action": "Example action taken.",
+        "result": "Example result [FILL IN a real figure]."
+      }
+    ]
+  },
+
   "selfIdentification": {
     "gender": "Prefer not to say",
     "raceEthnicity": "Prefer not to say",

@@ -38,6 +38,10 @@ Ask Kiro in chat, for example:
 
 By default (`messagingMode: "ask"`) Kiro shows you each message and recipient and waits for your approval before sending.
 
+## Interview preparation
+
+Kiro can build a tailored interview guide for a specific job and run mock interviews, using the job description and your private profile. It works for any profession. Reference `#interview-prep` in chat to turn it on. Generated guides go to `interview-prep/` and are git-ignored. See [docs/INTERVIEW-PREP.md](docs/INTERVIEW-PREP.md).
+
 ## Layout
 
 ```
@@ -45,7 +49,9 @@ By default (`messagingMode: "ask"`) Kiro shows you each message and recipient an
 profile/profile.example.json         profile template
 profile/README.md                    field documentation
 scripts/                             Playwright scripts (LinkedIn collect, apply, connections; Naukri collect)
+.kiro/steering/interview-prep.md     interview prep instructions (manual, load with #interview-prep)
 templates/messages.md                referral, connection note and follow-up templates
+templates/interview-prep/            interview guide skeleton files
 tracker/*.example.json               tracker formats
 docs/                                MCP config example and setup guide
 ```

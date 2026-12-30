@@ -8,6 +8,9 @@ profile/profile.json
 tracker/*.json
 !tracker/*.example.json
 
+# Generated interview prep guides (personal). Templates in templates/interview-prep/ stay tracked.
+/interview-prep/
+
 # Browser captures, logs, profiles
 .playwright-mcp/
 *.log
