@@ -1,0 +1,18 @@
+{
+  "_doc": "Copy to tracker/applications.json (git-ignored). One row per application so a job is never applied to twice. route: easy-apply | quick-apply | company-site | referral. status: submitted | need-input | skipped | failed.",
+  "applications": [
+    {
+      "company": "Example Corp",
+      "role": "Example Role",
+      "location": "City A",
+      "site": "linkedin",
+      "jobId": "0000000000",
+      "jobUrl": "https://www.linkedin.com/jobs/view/0000000000/",
+      "route": "easy-apply",
+      "dateApplied": "2025-01-01",
+      "status": "submitted",
+      "notes": ""
+    }
+  ],
+  "connectionNotesThisMonth": { "month": "2025-01", "used": 0, "limit": 3 }
+}

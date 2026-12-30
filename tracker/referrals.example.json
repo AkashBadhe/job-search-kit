@@ -1,0 +1,19 @@
+{
+  "_doc": "Copy to tracker/referrals.json (git-ignored). One row per job on the referral route. status: pending | replied | referred | no-reply-applied | declined. dueDate = dateSent + messaging.fallbackDays; when it passes with no reply, apply directly.",
+  "referrals": [
+    {
+      "company": "Example Corp",
+      "role": "Example Role",
+      "location": "City A",
+      "jobUrl": "https://www.linkedin.com/jobs/view/0000000000/",
+      "contact": "John Example",
+      "contactUrl": "https://www.linkedin.com/in/example-contact/",
+      "degree": 1,
+      "channel": "message",
+      "dateSent": "2025-01-01",
+      "dueDate": "2025-01-05",
+      "status": "pending",
+      "notes": ""
+    }
+  ]
+}

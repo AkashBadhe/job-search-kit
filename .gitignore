@@ -1,0 +1,25 @@
+# Personal profile and documents
+profile/profile.json
+*.pdf
+*.doc
+*.docx
+
+# Trackers hold personal job-search data. Only the examples are committed.
+tracker/*.json
+!tracker/*.example.json
+
+# Browser captures, logs, profiles
+.playwright-mcp/
+*.log
+*.jpeg
+*.jpg
+*.png
+*.yml
+.playwright-profile*/
+user-data/
+
+# Real MCP config (keep only docs/mcp.example.json)
+.kiro/settings/mcp.json
+
+# Build-process files
+.review/

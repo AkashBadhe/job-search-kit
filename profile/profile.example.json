@@ -1,0 +1,115 @@
+{
+  "_doc": "Copy this file to profile/profile.json (git-ignored) and replace every placeholder. Field meanings are in profile/README.md. Keys starting with _ are ignored. Leave a value null/empty/0 if it does not apply: the agent will then ask you instead of guessing.",
+
+  "identity": {
+    "fullName": "Jane Doe",
+    "firstName": "Jane",
+    "lastName": "Doe",
+    "preferredName": "Jane",
+    "email": "jane@example.com",
+    "phone": "00000 00000",
+    "phoneCountry": "India (+91)",
+    "phoneType": "Mobile",
+    "linkedinUrl": "https://www.linkedin.com/in/example-profile",
+    "portfolioUrl": "https://example.com"
+  },
+
+  "location": {
+    "city": "City",
+    "state": "State",
+    "country": "Country",
+    "postalCode": "000000",
+    "addressLine": "1 Example Street"
+  },
+
+  "professional": {
+    "headline": "Example professional headline",
+    "currentTitle": "Example Title",
+    "currentEmployer": "Example Corp",
+    "totalYears": 0,
+    "skills": {
+      "Example Skill A": 0,
+      "Example Skill B": 0
+    },
+    "skillAliases": {
+      "Example Skill A": ["ExampleSkillA"]
+    },
+    "employerHistory": ["Example Corp", "Sample Industries"],
+    "education": [
+      { "level": "Bachelor", "degree": "Bachelor of Example", "field": "Example Studies", "school": "Example University", "year": 2000 }
+    ],
+    "certifications": []
+  },
+
+  "compensation": {
+    "currency": "INR",
+    "unit": "annual amount in full currency units, for example 1200000 (not 12 lakhs)",
+    "currentCtc": 0,
+    "expectedCtc": 0,
+    "noticePeriodDays": 0,
+    "currentlyServingNotice": false
+  },
+
+  "workPreferences": {
+    "workAuthorization": ["Country"],
+    "needsSponsorship": false,
+    "willingToRelocate": false,
+    "willingToTravelPercent": 0,
+    "openToContract": false,
+    "preferredLocations": ["City A", "City B", "Remote"],
+    "excludedLocations": ["City X", "City Y"],
+    "workModes": ["remote", "hybrid"]
+  },
+
+  "search": {
+    "targetTitles": ["Example Role", "Senior Example Role"],
+    "titleKeywords": ["example"],
+    "excludeTitleKeywords": ["intern", "trainee"],
+    "seniorityKeywords": ["senior", "lead", "principal"],
+    "juniorKeywords": ["junior", "fresher", "intern", "trainee", "entry level"],
+    "requireSeniority": true,
+    "minExpectedCtcForFilters": 0,
+    "maxApplicationsPerRun": 10,
+    "acceptTermsCheckboxes": false
+  },
+
+  "documents": {
+    "resumePath": "C:\\Users\\<you>\\Documents\\resume.pdf",
+    "coverLetter": "",
+    "pitch": "Two or three sentences in your own words: who you are, what you do, why you want this kind of role."
+  },
+
+  "messaging": {
+    "messagingMode": "ask",
+    "fallbackDays": 4,
+    "templatesFile": "templates/messages.md"
+  },
+
+  "answers": {
+    "_doc": "Optional answers for free-text or judgement questions. Leave null to be asked instead.",
+    "referredBy": null,
+    "howDidYouHear": "LinkedIn",
+    "hasOtherOffers": null,
+    "communicationRating": null,
+    "englishLevel": null,
+    "leadershipSummary": null,
+    "scaleSummary": null,
+    "cloudSummary": null,
+    "toolsSummary": null
+  },
+
+  "declarations": {
+    "_doc": "true or false for each. null = the agent will stop and ask.",
+    "conflictOfInterest": null,
+    "restrictionsOrRelatives": null,
+    "criminalOrDisciplinary": null
+  },
+
+  "selfIdentification": {
+    "gender": "Prefer not to say",
+    "raceEthnicity": "Prefer not to say",
+    "veteranStatus": "Prefer not to say",
+    "disabilityStatus": "Prefer not to say",
+    "other": "Prefer not to say"
+  }
+}
